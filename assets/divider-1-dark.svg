@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="12" viewBox="0 0 960 12" fill="none">
+  <defs>
+    <linearGradient id="adiv1_dark_l" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="adiv1_dark_r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="adiv1_dark_cl"><rect x="0" y="5" width="474" height="2"/></clipPath>
+    <clipPath id="adiv1_dark_cr"><rect x="486" y="5" width="474" height="2"/></clipPath>
+  </defs>
+  <style>
+    @keyframes outL {
+      0% { transform: translateX(0px); opacity: 0; }
+      18%, 78% { opacity: 1; }
+      100% { transform: translateX(-520px); opacity: 0; }
+    }
+    @keyframes outR {
+      0% { transform: translateX(0px); opacity: 0; }
+      18%, 78% { opacity: 1; }
+      100% { transform: translateX(520px); opacity: 0; }
+    }
+    @keyframes cPulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    .ol { opacity: 0; animation: outL 4.6s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; animation-fill-mode: both; }
+    .or { opacity: 0; animation: outR 4.6s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; animation-fill-mode: both; }
+    .cp { animation: cPulse 2.3s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .ol, .or, .cp { animation: none; } .ol, .or { opacity: 0; } }
+  </style>
+  <line x1="0" y1="6" x2="960" y2="6" stroke="#30363D" stroke-width="0.9"/>
+  <rect x="466" y="4" width="1" height="4" fill="#484F58"/>
+  <rect x="493" y="4" width="1" height="4" fill="#484F58"/>
+  <polygon points="480,2 484,6 480,10 476,6" fill="#38BDF8" class="cp"/>
+  <g clip-path="url(#adiv1_dark_cl)"><rect x="474" y="5" width="150" height="2" fill="url(#adiv1_dark_l)" class="ol"/></g>
+  <g clip-path="url(#adiv1_dark_cr)"><rect x="336" y="5" width="150" height="2" fill="url(#adiv1_dark_r)" class="or"/></g>
+</svg>

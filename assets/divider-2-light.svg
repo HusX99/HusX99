@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="12" viewBox="0 0 960 12" fill="none">
+  <defs>
+    <linearGradient id="adiv2_light_g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#059669" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes pktFlow {
+      0% { stroke-dashoffset: 64; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes nodeLit {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .pf { stroke-dasharray: 12 20; animation: pktFlow 2.8s linear infinite; }
+    .n1 { animation: nodeLit 3.2s ease-in-out infinite 0s; }
+    .n2 { animation: nodeLit 3.2s ease-in-out infinite 0.8s; }
+    .n3 { animation: nodeLit 3.2s ease-in-out infinite 1.6s; }
+    @media (prefers-reduced-motion: reduce) { .pf, .n1, .n2, .n3 { animation: none; stroke-dasharray: none; opacity: 1; } }
+  </style>
+  <line x1="0" y1="6" x2="960" y2="6" stroke="#D0D7DE" stroke-width="0.9"/>
+  <line x1="80" y1="6" x2="880" y2="6" stroke="url(#adiv2_light_g)" stroke-width="1.4" class="pf"/>
+  <rect x="160" y="3" width="1.2" height="6" fill="#94A3B8"/>
+  <rect x="320" y="3" width="1.2" height="6" fill="#94A3B8"/>
+  <rect x="640" y="3" width="1.2" height="6" fill="#94A3B8"/>
+  <rect x="800" y="3" width="1.2" height="6" fill="#94A3B8"/>
+  <circle cx="320" cy="6" r="2.1" fill="#0284C7" class="n1"/>
+  <circle cx="480" cy="6" r="2.5" fill="#059669" class="n2"/>
+  <circle cx="640" cy="6" r="2.1" fill="#0284C7" class="n3"/>
+</svg>

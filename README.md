@@ -8,9 +8,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img src="assets/divider-dark.svg" alt="" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-1-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-1-light.svg" />
+    <img src="assets/divider-1-dark.svg" alt="" width="100%" />
   </picture>
 </p>
 
@@ -32,9 +32,9 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img src="assets/divider-dark.svg" alt="" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-2-light.svg" />
+    <img src="assets/divider-2-dark.svg" alt="" width="100%" />
   </picture>
 </p>
 
@@ -47,7 +47,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
         <a href="https://github.com/HusX99/vibe-slayer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/emblems/vibeslayer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/emblems/vibeslayer-light.svg" /><img src="assets/emblems/vibeslayer-dark.svg" alt="vibe-slayer" height="78" /></picture></a>
       </p>
       <p align="center">
-        <a href="https://github.com/HusX99/vibe-slayer"><strong>vibe-slayer</strong></a><br /><sub><samp>Rust / C99</samp></sub>
+        <a href="https://github.com/HusX99/vibe-slayer"><strong>vibe-slayer</strong></a>
       </p>
       <p>Protects software, models, and digital assets from AI-era reverse engineering.</p>
     </td>
@@ -56,7 +56,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
         <a href="https://github.com/HusX99/proxysnare"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/emblems/proxysnare-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/emblems/proxysnare-light.svg" /><img src="assets/emblems/proxysnare-dark.svg" alt="proxysnare" height="78" /></picture></a>
       </p>
       <p align="center">
-        <a href="https://github.com/HusX99/proxysnare"><strong>proxysnare</strong></a><br /><sub><samp>JS / Python</samp></sub>
+        <a href="https://github.com/HusX99/proxysnare"><strong>proxysnare</strong></a>
       </p>
       <p>Detects Burp/Caido Repeater tampering and replay via bound WebCrypto keys and canaries.</p>
     </td>
@@ -67,7 +67,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
         <a href="https://github.com/HusX99/veilbreak"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/emblems/veilbreak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/emblems/veilbreak-light.svg" /><img src="assets/emblems/veilbreak-dark.svg" alt="veilbreak" height="78" /></picture></a>
       </p>
       <p align="center">
-        <a href="https://github.com/HusX99/veilbreak"><strong>veilbreak</strong></a><br /><sub><samp>JS / Python</samp></sub>
+        <a href="https://github.com/HusX99/veilbreak"><strong>veilbreak</strong></a>
       </p>
       <p>Catches stealth and headless browsers using cross-realm checks, timing, and single-use tickets.</p>
     </td>
@@ -76,7 +76,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
         <a href="https://github.com/HusX99/crushgrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/emblems/crushgrid-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/emblems/crushgrid-light.svg" /><img src="assets/emblems/crushgrid-dark.svg" alt="crushgrid" height="78" /></picture></a>
       </p>
       <p align="center">
-        <a href="https://github.com/HusX99/crushgrid"><strong>crushgrid</strong></a><br /><sub><samp>Rust</samp></sub>
+        <a href="https://github.com/HusX99/crushgrid"><strong>crushgrid</strong></a>
       </p>
       <p>Adaptive multi-codec archiver with per-slab routing, BLAKE3 deduplication, and AEAD framing.</p>
     </td>
@@ -85,9 +85,9 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img src="assets/divider-dark.svg" alt="" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-3-light.svg" />
+    <img src="assets/divider-3-dark.svg" alt="" width="100%" />
   </picture>
 </p>
 
