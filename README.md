@@ -55,7 +55,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
       <p align="center">
         <a href="https://github.com/HusX99/vibe-slayer"><strong>vibe-slayer</strong></a><br /><sub><samp>Rust / C99</samp></sub>
       </p>
-      <p>Seals and delivers Linux <code>ELF64</code> binaries and static assets so payloads stay encrypted on disk. Pairs static-PIE Intel CET binaries with ephemeral AES-256-GCM / ECDH P-256 leases and headerless ChaCha20-Poly1305 vaults.</p>
+      <p>Encrypts binaries and web assets at rest with ephemeral leases and AEAD vaults.</p>
     </td>
     <td width="50%" valign="top">
       <p align="center">
@@ -64,7 +64,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
       <p align="center">
         <a href="https://github.com/HusX99/proxysnare"><strong>proxysnare</strong></a><br /><sub><samp>JS / Python</samp></sub>
       </p>
-      <p>Breaks out-of-band Burp and Caido Repeater tampering and naive MitM replay without shipping static client secrets. Requests bind to non-extractable WebCrypto keys, single-use HMAC-SHA256 freshness proofs, and rotating decoy canaries.</p>
+      <p>Detects Burp/Caido Repeater tampering and replay via bound WebCrypto keys and canaries.</p>
     </td>
   </tr>
   <tr>
@@ -75,7 +75,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
       <p align="center">
         <a href="https://github.com/HusX99/veilbreak"><strong>veilbreak</strong></a><br /><sub><samp>JS / Python</samp></sub>
       </p>
-      <p>Detects headless and stealth-patched browsers where spoofing leaks across execution boundaries. Verifies 14 Chromium/Gecko runtime checks, <code>iframe</code> and Web Worker coherence, input timing, and single-use server tickets.</p>
+      <p>Catches stealth and headless browsers using cross-realm checks, timing, and single-use tickets.</p>
     </td>
     <td width="50%" valign="top">
       <p align="center">
@@ -84,7 +84,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
       <p align="center">
         <a href="https://github.com/HusX99/crushgrid"><strong>crushgrid</strong></a><br /><sub><samp>Rust</samp></sub>
       </p>
-      <p>Archives mixed binary and text corpora where any single compressor leaves ratio on the table. Routes slabs across Zstd, Bzip3, LZMA2 (+BCJ), PPMd7, and LZ4 with BLAKE3 deduplication and AES-256-GCM cluster framing.</p>
+      <p>Adaptive multi-codec archiver with per-slab routing, BLAKE3 deduplication, and AEAD framing.</p>
     </td>
   </tr>
 </table>
