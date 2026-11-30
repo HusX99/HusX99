@@ -49,7 +49,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
       <p align="center">
         <a href="https://github.com/HusX99/vibe-slayer"><strong>vibe-slayer</strong></a><br /><sub><samp>Rust / C99</samp></sub>
       </p>
-      <p>Encrypts binaries and web assets at rest with ephemeral leases and AEAD vaults.</p>
+      <p>Protects software, models, and digital assets from AI-era reverse engineering.</p>
     </td>
     <td width="50%" valign="top">
       <p align="center">
