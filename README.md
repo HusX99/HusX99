@@ -6,12 +6,6 @@
   </picture>
 </p>
 
-### Contact
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/houssem-eddine-benazzi-586b5635a/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/badge-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/badges/badge-linkedin-light.svg" /><img src="assets/badges/badge-linkedin-dark.svg" alt="LinkedIn" width="38" height="38" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://ctftime.org/team/419024/" title="CTFtime — Temp0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/badge-ctftime-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/badges/badge-ctftime-light.svg" /><img src="assets/badges/badge-ctftime-dark.svg" alt="CTFtime — Temp0" width="38" height="38" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="mailto:h.benazzi@protonmail.com" title="ProtonMail — h.benazzi@protonmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/badge-mail-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/badges/badge-mail-light.svg" /><img src="assets/badges/badge-mail-dark.svg" alt="ProtonMail — h.benazzi@protonmail.com" width="38" height="38" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://discord.com/users/_husmus" title="Discord: _husmus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/badge-discord-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/badges/badge-discord-light.svg" /><img src="assets/badges/badge-discord-dark.svg" alt="Discord: _husmus" width="38" height="38" /></picture></a>
-</p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />

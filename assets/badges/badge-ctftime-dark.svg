@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none" role="img" aria-label="CTFtime — Temp0">
-  <title>CTFtime — Temp0</title>
-  <g transform="translate(2, 6)">
-    <polygon points="0,0 40,0 40,32 0,32 10,16" fill="#FF2A4B"/>
-    <rect x="16.5" y="7" width="15.5" height="18" fill="none" stroke="#FFFFFF" stroke-width="2.7"/>
-    <polyline points="21,11.5 27,16 21,20.5" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
-  </g>
-</svg>
