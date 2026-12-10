@@ -47,9 +47,9 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
         <a href="https://github.com/HusX99/vibe-slayer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/emblems/vibeslayer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/emblems/vibeslayer-light.svg" /><img src="assets/emblems/vibeslayer-dark.svg" alt="vibe-slayer" height="78" /></picture></a>
       </p>
       <p align="center">
-        <a href="https://github.com/HusX99/vibe-slayer"><strong>vibe-slayer</strong></a>
+        <a href="https://github.com/HusX99/vibe-slayer"><strong>vibe-slayer</strong></a> · <a href="https://vibeslayer.temperature0.org">Website</a>
       </p>
-      <p>Protects software, models, and digital assets from AI-era reverse engineering.</p>
+      <p>Runtime protection for web apps, AI models, 3D assets, APIs, and binaries.</p>
     </td>
     <td width="50%" valign="top">
       <p align="center">
@@ -58,7 +58,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
       <p align="center">
         <a href="https://github.com/HusX99/proxysnare"><strong>proxysnare</strong></a>
       </p>
-      <p>Detects Burp/Caido Repeater tampering and replay via bound WebCrypto keys and canaries.</p>
+      <p>Zero-dependency reverse proxy and middleware that stops Burp Suite, Caido Repeater, and API tampering.</p>
     </td>
   </tr>
   <tr>
@@ -69,7 +69,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
       <p align="center">
         <a href="https://github.com/HusX99/veilbreak"><strong>veilbreak</strong></a>
       </p>
-      <p>Catches stealth and headless browsers using cross-realm checks, timing, and single-use tickets.</p>
+      <p>Zero-dependency browser integrity gate that blocks Playwright, Puppeteer, Firecrawl, and stealth browsers.</p>
     </td>
     <td width="50%" valign="top">
       <p align="center">
@@ -78,7 +78,7 @@ Everyone has the same tools and frameworks. **Creativity** is the edge you canno
       <p align="center">
         <a href="https://github.com/HusX99/crushgrid"><strong>crushgrid</strong></a>
       </p>
-      <p>Adaptive multi-codec archiver with per-slab routing, BLAKE3 deduplication, and AEAD framing.</p>
+      <p>Distributed multi-node compression and archival CLI in Rust.</p>
     </td>
   </tr>
 </table>
